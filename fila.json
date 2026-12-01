@@ -290,6 +290,15 @@
     "lembrete": "Pé no Freio: hoje, 2/12, é o dia da decisão sobre o ritmo dos Reels (combinado em 26/11).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole esta frase: \"Hoje é a decisão de 2/12 sobre o ritmo dos Reels. Leia conhecimento/metricas/leituras-reels.csv e a pesquisa em analises/2026-11-26-pesquisa-alcance e me diga se mantemos 2 Reels por dia ou passamos para 1 com músicas alternadas.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta.\n\nA regra combinada: se os Reels de 30/11 a 2/12 voltarem a 100 pessoas ou mais, fica como está. Se ficarem abaixo de 40, de 3 a 9/12 vai 1 Reels por dia, com 3 ou 4 músicas diferentes."
   },
   {
+    "quando": "2026-12-02T12:00:00-03:00",
+    "imagem": "2026-12-02-m33.jpg",
+    "video": "2026-12-02-m33.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem achou que ia cair o salário inteiro.\n\nA 1ª parcela do 13º é metade do salário, sem descontos. A 2ª chega até 20/12, já com os descontos.\n\nHoje às 19h: conversa nova. Minha mãe trocou de número.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#13salario #decimoterceiro #humor #financaspessoais",
+    "alt": "Cachorro grande sentado no chão da cozinha diante de uma tigela de metal enorme com um único grão de ração no fundo, olhando para a câmera sem expressão.",
+    "ia": true,
+    "publicado": null
+  },
+  {
     "quando": "2026-12-02T19:00:00-03:00",
     "imagem": "2026-12-02-ep4.jpg",
     "video": "2026-12-02-ep4.mp4",
@@ -297,6 +306,15 @@
     "legenda": "Na sua família, a pergunta de segurança seria qual?\n\nNúmero novo, pressa e Pix: o golpe do falso parente sempre chega assim, e dezembro, com o 13º na conta, é a época dele. Antes de mandar qualquer coisa, pé no freio: pede um áudio, liga no número antigo e faz a pergunta que só a família sabe.\n\n81% dos adultos foram alvo de golpe em 12 meses, 64% deles pelo WhatsApp (GASA, 2026).\n\nSexta tem quadrinho novo da Lia e do Beto. Segue o @penofreio.com.br pra não perder.\n\nConversa fictícia. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#golpe #whatsapp #13salario #humor #financaspessoais",
     "alt": "Tela de conversa de celular, à tarde. Ela conta que a mãe trocou de número e pede R$ 680 para um boleto. Ele sugere pedir um áudio e ligar; a mãe falsa diz que o microfone quebrou e que está numa reunião, mas a mãe dela é aposentada. Na pergunta de segurança, a falsa responde peru, e a mãe de verdade faz lasanha há 20 anos. Ela liga no número antigo: era a mãe, que está ótima e diz que este ano vai fazer peru. Ele: Pede um áudio pra ela. Agora eu desconfio até da sua mãe de verdade. Fecha com a pergunta: Na sua família, a pergunta de segurança seria qual?",
     "ia": false,
+    "publicado": null
+  },
+  {
+    "quando": "2026-12-03T12:00:00-03:00",
+    "imagem": "2026-12-03-m35.jpg",
+    "video": "2026-12-03-m35.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem abre o app do banco com um olho só.\n\nAmanhã às 19h: quadrinho novo da Lia e do Beto.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#blackfriday #fatura #humor #financaspessoais",
+    "alt": "Golden retriever sentado no sofá cobrindo os olhos com as patas, espiando a tela de um celular na almofada à frente.",
+    "ia": true,
     "publicado": null
   },
   {
