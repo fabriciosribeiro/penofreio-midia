@@ -362,6 +362,37 @@
     "lembrete": "Pé no Freio: hoje é criar os Destaques do perfil (cerca de 5 min). Destaque é a bolinha abaixo da bio que guarda Stories para sempre: é a vitrine que quem visita o perfil vê antes de seguir.\n\nCrie dois:\n- \"Episódios\": os Stories dos episódios da semana (ep. 4, \"Ela voltou\", \"A parcela do Jorge\").\n- \"Nunca pede\": o Story do ep. 4 (golpe do falso parente).\n\nPasso a passo:\n1. No perfil @penofreio.com.br, toque em \"Novo\" (o \"+\" abaixo da bio).\n2. Marque os Stories da lista (aparecem os dos últimos dias) e toque em \"Avançar\".\n3. Escreva o nome (\"Episódios\") e toque em \"Adicionar\" (ou \"Concluir\").\n4. Repita para \"Nunca pede\".\n5. Capa (opcional): segure o Destaque, \"Editar destaque\", \"Editar capa\"; pode deixar a imagem do próprio Story por enquanto.\n\nDaqui para frente, cada Story de episódio entra no Destaque \"Episódios\": ao publicar o Story, toque em \"Destaque\" (coração) no canto de baixo."
   },
   {
+    "quando": "2026-12-07T12:00:00-03:00",
+    "imagem": "2026-12-05-m42.jpg",
+    "video": "2026-12-05-m42.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pro grupo do amigo secreto, antes que alguém tenha ideia.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#amigosecreto #natal #humor #financaspessoais",
+    "alt": "Gato cinza deitado na cama à noite, no escuro, com os olhos arregalados de susto encarando a tela acesa de um celular, as duas patas da frente paradas no ar.",
+    "ia": true,
+    "publicado": null
+  },
+  {
+    "quando": "2026-12-08T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje é escrever os memes do Boleto para o teste que começa em 14/12 (o gato laranja impassível como protagonista fixo, em foto realista, 3 por semana). Os memes de 7, 9 e 11/12 já estão agendados (as reservas m42, m36 e m35).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 8/12. Escreva os roteiros dos memes do Boleto para 14, 16, 21 e 23/12 (teste combinado em 1/12), com a imagem de referência do Boleto, e me mostre para aprovar.\"\n4. Aprove os roteiros; as imagens só são geradas depois do seu ok."
+  },
+  {
+    "quando": "2026-12-09T12:00:00-03:00",
+    "imagem": "2026-12-06-m36.jpg",
+    "video": "2026-12-06-m36.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem ia reaproveitar os enfeites.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#natal #decoracaodenatal #humor #financaspessoais",
+    "alt": "Golden retriever num corredor de loja de enfeites de Natal, enrolado em pisca-pisca aceso, segurando na boca uma cestinha cheia de bolas coloridas e uma estrela, olhando sério para a câmera.",
+    "ia": true,
+    "publicado": null
+  },
+  {
+    "quando": "2026-12-11T12:00:00-03:00",
+    "imagem": "2026-12-03-m35.jpg",
+    "video": "2026-12-03-m35.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem abre o app do banco com um olho só.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#13salario #fatura #humor #financaspessoais",
+    "alt": "Golden retriever sentado no sofá cobrindo os olhos com as patas, espiando a tela de um celular na almofada à frente.",
+    "ia": true,
+    "publicado": null
+  },
+  {
     "quando": "2026-12-14T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 14/12, três coisas combinadas em 1/12:\n\n1. Pixel da Meta no site: precisa entrar no ar agora para contar as visitas até a lista abrir em janeiro. É feito no repositório do produto.\n2. Anúncios de dezembro: rever o plano e começar a preparar os vídeos que serão anunciados (o anúncio roda de 26 a 30/12).\n3. A revisão da estratégia de dezembro e janeiro, em PDF, chega aqui hoje se o computador estiver ligado. Se não chegar até as 12h, ligue o computador ou siga o passo a passo.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Faça a revisão agendada (scripts/revisoes/2026-12-14.md), me mande o PDF pelo Telegram e me ajude a pôr o pixel da Meta no site.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
@@ -386,6 +417,10 @@
   {
     "quando": "2026-12-26T11:00:00-03:00",
     "lembrete": "Pé no Freio: o anúncio de vídeo começa hoje. Confira se está rodando (1 min):\n1. Abra o Gerenciador de Anúncios (app Meta Business Suite ou business.facebook.com/adsmanager).\n2. Na campanha de dezembro, a coluna \"Veiculação\" deve dizer \"Ativo\" e o \"Valor usado\" deve começar a subir até a noite.\n3. Se disser \"Em análise\" depois das 14h ou \"Rejeitado\", abra o Claude e cole: \"O anúncio de 26/12 não está rodando, a veiculação diz: (copie o que aparece)\"."
+  },
+  {
+    "quando": "2026-12-28T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje é avaliar o teste dos memes do Boleto (14 a 23/12) contra os memes de antes: alcance, envios, visitas ao perfil e quantas rodadas de aprovação cada um pediu.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 28/12. Compare os memes do Boleto com os 8 memes da régua de 1/12 (analises/2026-12-01-revisao-completa) e me diga se o Boleto fica, se os memes caem para 1 ou 2 por semana ou se param.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
   {
     "quando": "2026-12-31T09:00:00-03:00",
