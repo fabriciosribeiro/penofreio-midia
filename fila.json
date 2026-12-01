@@ -313,13 +313,8 @@
     "publicado": null
   },
   {
-    "quando": "2026-12-03T12:00:00-03:00",
-    "imagem": "2026-12-03-m35.jpg",
-    "video": "2026-12-03-m35.mp4",
-    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem abre o app do banco com um olho só.\n\nAmanhã às 19h: quadrinho novo da Lia e do Beto.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#blackfriday #fatura #humor #financaspessoais",
-    "alt": "Golden retriever sentado no sofá cobrindo os olhos com as patas, espiando a tela de um celular na almofada à frente.",
-    "ia": true,
-    "publicado": null
+    "quando": "2026-12-03T10:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje é dia de fixar o ep. 4 da conversa (\"Minha mãe trocou de número\", publicado ontem às 19h) no topo do perfil. É o post que mostra o que ninguém de verdade pede: ajuda a confiar em nós antes de pedirmos o telefone.\n\nPasso a passo (1 min):\n1. Abra o Instagram e confira que está na conta @penofreio.com.br.\n2. No perfil, toque no Reels do ep. 4 (o mais recente com a tela de conversa).\n3. Toque nos 3 pontinhos (canto de baixo, à direita) e em \"Fixar no perfil\" (pode aparecer como \"Fixar na grade do perfil\").\n4. Se avisar que já há 3 fixados: desfixe primeiro o que não for o \"O 13º chegou\" nem o ep. 1 (3 pontinhos, \"Desafixar do perfil\").\n5. Confira no perfil: os fixados ficam no topo com um alfinete.\n\nSe o \"O 13º chegou\" e o ep. 1 ainda não estiverem fixados, faça o mesmo com eles (no ep. 1, antes corrija a capa: 3 pontinhos, Editar, Editar capa)."
   },
   {
     "quando": "2026-12-04T12:00:00-03:00",
@@ -341,24 +336,6 @@
     "publicado": null
   },
   {
-    "quando": "2026-12-05T12:00:00-03:00",
-    "imagem": "2026-12-05-m42.jpg",
-    "video": "2026-12-05-m42.mp4",
-    "legenda": "Pra esses momentos: pé no freio.\n\nManda pro grupo do amigo secreto, antes que alguém tenha ideia.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#amigosecreto #natal #humor #financaspessoais",
-    "alt": "Gato cinza deitado na cama à noite, no escuro, com os olhos arregalados de susto encarando a tela acesa de um celular, as duas patas da frente paradas no ar.",
-    "ia": true,
-    "publicado": null
-  },
-  {
-    "quando": "2026-12-06T12:00:00-03:00",
-    "imagem": "2026-12-06-m36.jpg",
-    "video": "2026-12-06-m36.mp4",
-    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem ia reaproveitar os enfeites.\n\nHoje às 19h: quadrinho novo da Lia e do Beto.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#natal #decoracaodenatal #humor #financaspessoais",
-    "alt": "Golden retriever num corredor de loja de enfeites de Natal, enrolado em pisca-pisca aceso, segurando na boca uma cestinha cheia de bolas coloridas e uma estrela, olhando sério para a câmera.",
-    "ia": true,
-    "publicado": null
-  },
-  {
     "quando": "2026-12-06T19:00:00-03:00",
     "imagem": "2026-12-06-quadrinho.jpg",
     "video": "2026-12-06-quadrinho.mp4",
@@ -369,6 +346,10 @@
     "publicado": null
   },
   {
+    "quando": "2026-12-14T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 14/12, três coisas combinadas em 1/12:\n\n1. Pixel da Meta no site: precisa entrar no ar agora para contar as visitas até a lista abrir em janeiro. É feito no repositório do produto.\n2. Anúncios de dezembro: rever o plano e começar a preparar os vídeos que serão anunciados (o anúncio roda de 26 a 30/12).\n3. A revisão da estratégia de dezembro e janeiro, em PDF, chega aqui hoje se o computador estiver ligado. Se não chegar até as 12h, ligue o computador ou siga o passo a passo.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Faça a revisão agendada (scripts/revisoes/2026-12-14.md), me mande o PDF pelo Telegram e me ajude a pôr o pixel da Meta no site.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+  },
+  {
     "quando": "2026-12-18T12:00:00-03:00",
     "imagem": "2026-12-18-m03.jpg",
     "video": "2026-12-18-m03.mp4",
@@ -377,5 +358,29 @@
     "alt": "Gato cinza deitado na cama no escuro, de olhos arregalados, com o rosto iluminado pelo celular; no criado-mudo, o relógio marca 5h58.",
     "ia": true,
     "publicado": null
+  },
+  {
+    "quando": "2026-12-21T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 21/12, é o dia de decisões combinado:\n- qual episódio vira o anúncio de 26 a 30/12;\n- o ritmo dos memes (regra de 21/12);\n- trocar o fixado \"O 13º chegou\", cujo tema venceu em 20/12.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 21/12. Leia as métricas de dezembro e me recomende o criativo do anúncio de 26 a 30/12, o ritmo dos memes e a troca do fixado do 13º.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+  },
+  {
+    "quando": "2026-12-22T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje e amanhã é criar a campanha do anúncio de 26 a 30/12, para a Meta revisar antes do Natal. Precisa da conta de anúncios ligada ao Instagram e de uma forma de pagamento (cartão ou Pix).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 22/12. Me guie campo por campo na criação da campanha de vídeo de 26 a 30/12 no Gerenciador de Anúncios.\"\n4. Siga os passos com o Gerenciador aberto no computador (business.facebook.com/adsmanager)."
+  },
+  {
+    "quando": "2026-12-26T11:00:00-03:00",
+    "lembrete": "Pé no Freio: o anúncio de vídeo começa hoje. Confira se está rodando (1 min):\n1. Abra o Gerenciador de Anúncios (app Meta Business Suite ou business.facebook.com/adsmanager).\n2. Na campanha de dezembro, a coluna \"Veiculação\" deve dizer \"Ativo\" e o \"Valor usado\" deve começar a subir até a noite.\n3. Se disser \"Em análise\" depois das 14h ou \"Rejeitado\", abra o Claude e cole: \"O anúncio de 26/12 não está rodando, a veiculação diz: (copie o que aparece)\"."
+  },
+  {
+    "quando": "2026-12-31T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje começa o teste de seguidor pago (R$ 50, 4 dias), combinado em 1/12. Use o Reels escolhido em 21/12 (está na revisão de 21/12; se não lembrar, use o episódio com personagens de maior tempo médio).\n\nPasso a passo (5 min):\n1. Abra o Instagram na conta @penofreio.com.br e toque no Reels escolhido.\n2. Toque em \"Impulsionar\" (botão azul abaixo do vídeo).\n3. Objetivo: \"Mais visitas ao perfil\".\n4. Público: \"Criar o seu\". Local: Brasil. Idade: 20 a 40. Gênero: todos. Salve.\n5. Orçamento: R$ 12,50 por dia. Duração: 4 dias.\n6. Confira o pagamento e toque em \"Impulsionar post\". A Meta revisa em até 24 h.\n7. Anote quantos seguidores o perfil tem hoje (número no topo do perfil) e mande aqui ou para o Claude.\n\nSe o botão \"Impulsionar\" estiver cinza, o motivo aparece ao tocar nele; mande o print ao Claude."
+  },
+  {
+    "quando": "2027-01-04T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 4/01, três coisas combinadas:\n1. Resultado do teste de seguidor pago: custo por seguidor (R$ 50 dividido pelos seguidores novos de fora da casa).\n2. Verba do teste de cadastro de 11 a 31/01.\n3. Outras redes: ligar a publicação automática dos Reels no Facebook e começar o teste de 4 semanas no TikTok.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 4/01. Leia o resultado do impulsionamento, me recomende a verba do teste de cadastro de janeiro e me guie no Facebook automático e no teste do TikTok.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+  },
+  {
+    "quando": "2027-01-11T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   }
 ]
