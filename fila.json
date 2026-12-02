@@ -291,7 +291,8 @@
   },
   {
     "quando": "2026-12-02T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 2/12, é o dia da decisão sobre o ritmo dos Reels (combinado em 26/11).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole esta frase: \"Hoje é a decisão de 2/12 sobre o ritmo dos Reels. Leia conhecimento/metricas/leituras-reels.csv e a pesquisa em analises/2026-11-26-pesquisa-alcance e me diga se mantemos 2 Reels por dia ou passamos para 1 com músicas alternadas.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta.\n\nA regra combinada: se os Reels de 30/11 a 2/12 voltarem a 100 pessoas ou mais, fica como está. Se ficarem abaixo de 40, de 3 a 9/12 vai 1 Reels por dia, com 3 ou 4 músicas diferentes."
+    "lembrete": "Pé no Freio: hoje, 2/12, é o dia da decisão sobre o ritmo dos Reels (combinado em 26/11).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole esta frase: \"Hoje é a decisão de 2/12 sobre o ritmo dos Reels. Leia conhecimento/metricas/leituras-reels.csv e a pesquisa em analises/2026-11-26-pesquisa-alcance e me diga se mantemos 2 Reels por dia ou passamos para 1 com músicas alternadas.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta.\n\nA regra combinada: se os Reels de 30/11 a 2/12 voltarem a 100 pessoas ou mais, fica como está. Se ficarem abaixo de 40, de 3 a 9/12 vai 1 Reels por dia, com 3 ou 4 músicas diferentes.",
+    "enviado": "2026-12-02T13:49+00:00"
   },
   {
     "quando": "2026-12-02T12:00:00-03:00",
@@ -300,7 +301,11 @@
     "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem achou que ia cair o salário inteiro.\n\nA 1ª parcela do 13º é metade do salário, sem descontos. A 2ª chega até 20/12, já com os descontos.\n\nHoje às 19h: conversa nova. Minha mãe trocou de número.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nImagem feita com IA. Música: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#13salario #decimoterceiro #humor #financaspessoais",
     "alt": "Cachorro grande sentado no chão da cozinha diante de uma tigela de metal enorme com um único grão de ração no fundo, olhando para a câmera sem expressão.",
     "ia": true,
-    "publicado": null
+    "publicado": {
+      "id": "17983581603137660",
+      "link": "https://www.instagram.com/reel/Dgc06Y6Bvwf/",
+      "em": "2026-12-02T15:00+00:00"
+    }
   },
   {
     "quando": "2026-12-02T19:00:00-03:00",
