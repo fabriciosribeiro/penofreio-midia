@@ -490,5 +490,9 @@
   {
     "quando": "2027-01-11T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+  },
+  {
+    "quando": "2026-12-09T19:30:00-03:00",
+    "lembrete": "Pé no Freio: o ep. 5 da conversa (\"Presente de Natal\", a cadeira de R$ 900) saiu às 19h. Agora, 1 Story com enquete (cerca de 2 min). Por quê: deixa o anel colorido na foto do perfil e a enquete é a interação mais fácil de conseguir.\n\nPasso a passo:\n1. Abra o Instagram na conta @penofreio.com.br e toque no Reels de hoje, no perfil.\n2. Toque no aviãozinho (Compartilhar) e em \"Adicionar ao story\".\n3. Toque no ícone de figurinha (quadrado com carinha, no topo) e escolha \"Enquete\".\n4. Pergunta: Presente pra você mesmo no Natal?\n5. Opção 1: Já comprei  |  Opção 2: Tô me segurando\n6. Arraste a enquete para baixo do vídeo, sem cobrir as mensagens, e toque em \"Seus stories\".\n7. Depois de publicado, toque no story, em \"Destacar\" e escolha o Destaque \"Episódios\".\nSe alguém responder, o Claude prepara as respostas para você aprovar."
   }
 ]
