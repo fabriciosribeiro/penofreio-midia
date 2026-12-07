@@ -421,6 +421,10 @@
     "lembrete": "Pé no Freio: hoje, 14/12, três coisas combinadas em 1/12:\n\n1. Pixel da Meta no site: precisa entrar no ar agora para contar as visitas até a lista abrir em janeiro. É feito no repositório do produto.\n2. Anúncios de dezembro: rever o plano e começar a preparar os vídeos que serão anunciados (o anúncio roda de 26 a 30/12).\n3. A revisão da estratégia de dezembro e janeiro, em PDF, chega aqui hoje se o computador estiver ligado. Se não chegar até as 12h, ligue o computador ou siga o passo a passo.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Faça a revisão agendada (scripts/revisoes/2026-12-14.md), me mande o PDF pelo Telegram e me ajude a pôr o pixel da Meta no site.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
   {
+    "quando": "2026-12-14T10:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 14/12, combinamos olhar os 3 ganchos de explicativo que ficaram de reserva em 7/12, já com o resultado do vídeo de quinta (10/12).\n\nPasso a passo:\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Leia o resultado do explicativo de 10/12 e me ajude a escolher o próximo gancho entre os de reserva (posts/2026-12-10-qui-reels-explicativo-teste/premissas.md).\""
+  },
+  {
     "quando": "2026-12-18T12:00:00-03:00",
     "imagem": "2026-12-18-m03.jpg",
     "video": "2026-12-18-m03.mp4",
