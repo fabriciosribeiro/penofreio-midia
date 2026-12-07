@@ -24,6 +24,9 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          # rodada que ficou na fila pega a fila atual, não a do momento em que foi disparada
+          ref: main
       - name: Publicar o que venceu
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
@@ -39,6 +42,11 @@ jobs:
             git config user.name "publicador"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -am "fila: marca post publicado ou página vista"
-            git pull --rebase
+            if ! git pull --rebase; then
+              # outra rodada gravou a fila antes; a próxima rodada marca de novo (publicar.py não repete post)
+              git rebase --abort
+              echo "fila mudou durante a rodada; nada gravado"
+              exit 0
+            fi
             git push
           fi
