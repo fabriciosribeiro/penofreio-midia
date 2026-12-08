@@ -420,7 +420,8 @@
   },
   {
     "quando": "2026-12-08T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje é escrever os memes do Boleto para o teste que começa em 14/12 (o gato laranja impassível como protagonista fixo, em foto realista, 3 por semana). Os memes de 7, 9 e 11/12 já estão agendados (as reservas m42, m36 e m35).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 8/12. Escreva os roteiros dos memes do Boleto para 14, 16, 21 e 23/12 (teste combinado em 1/12), com a imagem de referência do Boleto, e me mostre para aprovar.\"\n4. Aprove os roteiros; as imagens só são geradas depois do seu ok."
+    "lembrete": "Pé no Freio: hoje é escrever os memes do Boleto para o teste que começa em 14/12 (o gato laranja impassível como protagonista fixo, em foto realista, 3 por semana). Os memes de 7, 9 e 11/12 já estão agendados (as reservas m42, m36 e m35).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 8/12. Escreva os roteiros dos memes do Boleto para 14, 16, 21 e 23/12 (teste combinado em 1/12), com a imagem de referência do Boleto, e me mostre para aprovar.\"\n4. Aprove os roteiros; as imagens só são geradas depois do seu ok.",
+    "enviado": "2026-12-08T14:56+00:00"
   },
   {
     "quando": "2026-12-09T12:00:00-03:00",
