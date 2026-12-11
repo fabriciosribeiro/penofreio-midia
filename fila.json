@@ -457,7 +457,9 @@
     "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem abre o app do banco com um olho só.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nMúsica: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#13salario #fatura #humor #financaspessoais",
     "alt": "Golden retriever sentado no sofá cobrindo os olhos com as patas, espiando a tela de um celular na almofada à frente.",
     "ia": true,
-    "publicado": null
+    "publicado": {
+      "suspenso": "fundador pediu em 11/12: não publicar no feed, vai só no status (anúncio do explicativo ainda rodando)"
+    }
   },
   {
     "quando": "2026-12-14T09:00:00-03:00",
