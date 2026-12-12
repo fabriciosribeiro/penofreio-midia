@@ -462,6 +462,10 @@
     }
   },
   {
+    "quando": "2026-12-14T08:30:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 14/12, montar os 8 posts da semana de 14 a 20/12 (3 memes, 2 quadrinhos, 1 explicativo, 1 conversa, 1 carrossel checklist). Na fila só existe o meme de sexta, 18/12.\n\nPasso a passo:\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Monte os posts da semana de 14 a 20/12 pelo briefing v2 (8 por semana) para eu aprovar em lote.\""
+  },
+  {
     "quando": "2026-12-14T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 14/12, três coisas combinadas em 1/12:\n\n1. Pixel da Meta no site: precisa entrar no ar agora para contar as visitas até a lista abrir em janeiro. É feito no repositório do produto.\n2. Anúncios de dezembro: rever o plano e começar a preparar os vídeos que serão anunciados (o anúncio roda de 26 a 30/12).\n3. A revisão da estratégia de dezembro e janeiro, em PDF, chega aqui hoje se o computador estiver ligado. Se não chegar até as 12h, ligue o computador ou siga o passo a passo.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Faça a revisão agendada (scripts/revisoes/2026-12-14.md), me mande o PDF pelo Telegram e me ajude a pôr o pixel da Meta no site.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
