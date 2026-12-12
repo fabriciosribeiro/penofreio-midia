@@ -12,7 +12,7 @@ no Telegram quando publica ou falha e quando aparece página nova no sitemap do 
 Segredos (GitHub Actions): INSTAGRAM_ACCESS_TOKEN e INSTAGRAM_USER_ID; TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID
 (opcionais: sem eles, os avisos só vão para o log). Os tokens nunca são impressos.
 """
-import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 VERSAO = "v27.0"
 TOKEN = os.environ["INSTAGRAM_ACCESS_TOKEN"]
@@ -174,6 +174,21 @@ def ja_publicado(item):
     return None
 
 
+def reler_fila(antiga):
+    """Busca a fila atual no GitHub, mantendo a marca dos lembretes já enviados nesta rodada."""
+    r = subprocess.run(["git", "pull", "--ff-only"], cwd=AQUI, capture_output=True, text=True)
+    if r.returncode:
+        avisar("Pé no Freio: não consegui conferir a fila na hora de publicar, então não publiquei. A próxima rodada tenta de novo.")
+        sys.exit(f"Falha ao reler a fila: {r.stderr.strip()}")
+    nova = json.load(open(FILA, encoding="utf-8"))
+    enviados = {(i["quando"], i["lembrete"]): i["enviado"] for i in antiga if i.get("lembrete") and i.get("enviado")}
+    for i in nova:
+        marca = enviados.get((i["quando"], i.get("lembrete")))
+        if marca and not i.get("enviado"):
+            i["enviado"] = marca
+    return nova
+
+
 def main():
     if MODO == "publicar":
         conferir_site()
@@ -194,6 +209,8 @@ def main():
         print(f"{proximos[0]['imagem']} sai em {int(espera // 60)} min: esperando o horário.", flush=True)
         time.sleep(espera)
         agora = datetime.datetime.now(datetime.timezone.utc)
+        fila = reler_fila(fila)  # a espera dura horas: um post pode ter sido suspenso ou remarcado nesse tempo
+        pendentes = [i for i in fila if not i.get("publicado") and not i.get("lembrete")]
     enviar_lembretes(fila, agora)
     vencidos = [i for i in pendentes if datetime.datetime.fromisoformat(i["quando"]) <= agora]
     if not vencidos:
