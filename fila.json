@@ -451,6 +451,11 @@
     }
   },
   {
+    "quando": "2026-12-09T19:30:00-03:00",
+    "lembrete": "Pé no Freio: o ep. 5 da conversa (\"Presente de Natal\", a cadeira de R$ 900) saiu às 19h. Agora, 1 Story com enquete (cerca de 2 min). Por quê: deixa o anel colorido na foto do perfil e a enquete é a interação mais fácil de conseguir.\n\nPasso a passo:\n1. Abra o Instagram na conta @penofreio.com.br e toque no Reels de hoje, no perfil.\n2. Toque no aviãozinho (Compartilhar) e em \"Adicionar ao story\".\n3. Toque no ícone de figurinha (quadrado com carinha, no topo) e escolha \"Enquete\".\n4. Pergunta: Presente pra você mesmo no Natal?\n5. Opção 1: Já comprei  |  Opção 2: Tô me segurando\n6. Arraste a enquete para baixo do vídeo, sem cobrir as mensagens, e toque em \"Seus stories\".\n7. Depois de publicado, toque no story, em \"Destacar\" e escolha o Destaque \"Episódios\".\nSe alguém responder, o Claude prepara as respostas para você aprovar.",
+    "enviado": "2026-12-10T06:26+00:00"
+  },
+  {
     "quando": "2026-12-11T12:00:00-03:00",
     "imagem": "2026-12-03-m35.jpg",
     "video": "2026-12-03-m35.mp4",
@@ -475,6 +480,24 @@
     "quando": "2026-12-14T10:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 14/12, combinamos olhar os 3 ganchos de explicativo que ficaram de reserva em 7/12, já com o resultado do vídeo de quinta (10/12).\n\nPasso a passo:\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 14/12. Leia o resultado do explicativo de 10/12 e me ajude a escolher o próximo gancho entre os de reserva (posts/2026-12-10-qui-reels-explicativo-teste/premissas.md).\"",
     "enviado": "2026-12-14T14:56+00:00"
+  },
+  {
+    "quando": "2026-12-15T12:00:00-03:00",
+    "imagem": "2026-12-15-m48.jpg",
+    "video": "2026-12-15-m48.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem sempre pede a sobremesa antes de dividir a conta.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nQuer o aviso de quando a lista abrir? Comenta FREIO.\n\nMúsica: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#confraternizacao #fimdeano #humor #financaspessoais",
+    "alt": "Gato laranja de coleira vermelha, sério, sentado à mesa de um restaurante com um copo d'água na frente, cercado de pratos sujos, ossos e copos vazios.",
+    "ia": true,
+    "publicado": null
+  },
+  {
+    "quando": "2026-12-17T12:00:00-03:00",
+    "imagem": "2026-12-17-m50b.jpg",
+    "video": "2026-12-17-m50b.mp4",
+    "legenda": "Pra esses momentos: pé no freio.\n\nManda pra quem não sabe dar só uma lembrancinha.\n\nSegue o @penofreio.com.br pra rir antes de comprar.\n\nQuer o aviso de quando a lista abrir? Comenta FREIO.\n\nMúsica: \"Llama in Pajama\", Rafael Krux (domínio público).\n\n#natal #presentedenatal #humor #financaspessoais",
+    "alt": "Gato laranja de coleira vermelha, de olhos fechados e queixo erguido, sentado em cima de um presente vermelho enorme entalado na porta de um apartamento, ao lado de uma árvore de Natal pequena.",
+    "ia": true,
+    "publicado": null
   },
   {
     "quando": "2026-12-18T12:00:00-03:00",
@@ -513,10 +536,5 @@
   {
     "quando": "2027-01-11T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
-  },
-  {
-    "quando": "2026-12-09T19:30:00-03:00",
-    "lembrete": "Pé no Freio: o ep. 5 da conversa (\"Presente de Natal\", a cadeira de R$ 900) saiu às 19h. Agora, 1 Story com enquete (cerca de 2 min). Por quê: deixa o anel colorido na foto do perfil e a enquete é a interação mais fácil de conseguir.\n\nPasso a passo:\n1. Abra o Instagram na conta @penofreio.com.br e toque no Reels de hoje, no perfil.\n2. Toque no aviãozinho (Compartilhar) e em \"Adicionar ao story\".\n3. Toque no ícone de figurinha (quadrado com carinha, no topo) e escolha \"Enquete\".\n4. Pergunta: Presente pra você mesmo no Natal?\n5. Opção 1: Já comprei  |  Opção 2: Tô me segurando\n6. Arraste a enquete para baixo do vídeo, sem cobrir as mensagens, e toque em \"Seus stories\".\n7. Depois de publicado, toque no story, em \"Destacar\" e escolha o Destaque \"Episódios\".\nSe alguém responder, o Claude prepara as respostas para você aprovar.",
-    "enviado": "2026-12-10T06:26+00:00"
   }
 ]
