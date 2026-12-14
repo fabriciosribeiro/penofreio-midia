@@ -501,6 +501,10 @@
     "enviado": "2026-12-14T22:08+00:00"
   },
   {
+    "quando": "2026-12-15T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 15/12, às 19h, é o dia do Reels explicativo \"O salário que paga o passado\". Ele ainda não está agendado: falta ajustar a voz e você aprovar o vídeo.\n\nPasso a passo (5 min):\n1. Ouça o vídeo com atenção em \"Caem\" (9 s) e \"Compra\" (28 s) e anote o que mais soar errado.\n2. No computador, abra o VS Code na pasta pe-no-freio-marketing e a conversa com o Claude.\n3. Cole: \"Vamos ajustar a voz do explicativo de hoje. Quero mudar: (suas palavras)\".\n4. Escolha de ouvido a melhor versão de cada frase e aprove o vídeo até as 18h."
+  },
+  {
     "quando": "2026-12-17T12:00:00-03:00",
     "imagem": "2026-12-17-m50b.jpg",
     "video": "2026-12-17-m50b.mp4",
