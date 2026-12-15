@@ -506,6 +506,16 @@
     "enviado": "2026-12-15T13:28+00:00"
   },
   {
+    "quando": "2026-12-15T19:00:00-03:00",
+    "imagem": "2026-12-14-explicativo.jpg",
+    "video": "2026-12-14-explicativo.mp4",
+    "capa": "2026-12-14-explicativo.jpg",
+    "legenda": "Seu salário chega inteiro ou a fatura já está esperando na porta?\n\nSalário curto existe, e não é culpa de ninguém. Mas o cartão faz uma coisa sem avisar: gasta hoje o salário do mês que vem. Antes de passar, vale a pergunta: o próximo salário aguenta mais essa?\n\nManda pra quem só viu o salário de passagem.\n\nSegue o @penofreio.com.br pra pensar antes de passar o cartão.\n\nValores de exemplo.\n\n#cartaodecredito #fatura #fimdemes #financaspessoais",
+    "alt": "Vídeo animado em fundo azul-escuro, com narração. Título: \"Salário caiu. Fatura levou.\" Uma fatura com olhos e boca engole as moedas do salário: de R$ 2.400, ela leva R$ 1.500 e sobram R$ 900. O cartão cobre a falta, e o próximo salário já aparece mordido. Um semáforo acende âmbar antes da maquininha: \"O próximo salário aguenta mais essa?\". Fecha com \"Compra que espera é salário que volta pra você.\"",
+    "ia": true,
+    "publicado": null
+  },
+  {
     "quando": "2026-12-17T12:00:00-03:00",
     "imagem": "2026-12-17-m50b.jpg",
     "video": "2026-12-17-m50b.mp4",
@@ -518,6 +528,10 @@
     "quando": "2026-12-17T12:05:00-03:00",
     "lembrete": "Pé no Freio: hoje, 17/12, fixar o comentário da palavra FREIO e publicar o Story do meme \"A lembrancinha\".\n\nParte 1, comentário (1 min), depois que chegar o aviso de post publicado:\n1. Copie a próxima mensagem: toque e segure, depois \"Copiar\".\n2. Abra o Instagram na conta @penofreio.com.br e abra o meme de hoje.\n3. Toque no balão de comentários, cole o texto e envie.\n4. Toque e segure o seu comentário e toque no alfinete (\"Fixar comentário\").\n\nSe o meme ainda não apareceu no perfil, espere o aviso de publicado. Se não aparecer a opção de fixar, atualize a página do post e tente de novo.\n\nParte 2, Story (1 min):\n1. Abra este link no celular: https://raw.githubusercontent.com/fabriciosribeiro/penofreio-midia/main/imagens/2026-12-17-story.jpg\n2. Toque e segure a imagem e salve na galeria.\n3. No Instagram, toque no \"+\", escolha \"Story\" e selecione a imagem.\n4. Não precisa escrever nada: o texto já está na imagem. Toque em \"Seu story\".\n\nQuem responder FREIO no Story aparece nas suas mensagens diretas.\n\nSe alguém comentar ou responder FREIO, responda por mensagem direta em até 24 h em dias úteis. O texto está em conhecimento/captura-suave.md.",
     "texto_app": "O Pé no Freio é um assistente no WhatsApp que te ajuda a pensar antes de comprar e a sair do aperto do cartão. A lista de espera abre no começo de 2027, e entrar é de graça. Quer o aviso? Comenta FREIO que eu te mando uma mensagem."
+  },
+  {
+    "quando": "2026-12-18T10:00:00-03:00",
+    "lembrete": "Pé no Freio: liberar as mensagens diretas automáticas da palavra FREIO, antes do anúncio de 26/12 (10 min).\n\nPasso a passo:\n1. No celular, no Instagram @penofreio.com.br: perfil, ☰, Configurações, Mensagens e respostas aos stories, Ferramentas conectadas. Ligue \"Permitir acesso às mensagens\".\n2. No computador, abra developers.facebook.com, Meus apps, \"Pé no Freio Publicador\", Casos de uso, Instagram, Permissões. Adicione instagram_manage_messages.\n3. Abra business.facebook.com/settings, portfólio \"Pé no Freio Conteúdo\", Usuários do sistema, \"publicador-instagram\", Gerar novo token. App \"Pé no Freio Publicador\", expiração Nunca. Marque instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_comments e instagram_manage_messages.\n4. Cole o token novo no arquivo .env da pasta pe-no-freio-marketing, na linha INSTAGRAM_ACCESS_TOKEN (nunca no chat).\n5. Abra uma conversa com o Claude e cole: \"Troquei o token com a permissão de mensagens. Teste a DM automática do FREIO.\"\n6. Comente FREIO num post nosso pelo seu perfil pessoal para o teste.\n\nSe algum menu não aparecer com esse nome, mande um print para o Claude."
   },
   {
     "quando": "2026-12-18T12:00:00-03:00",
@@ -554,15 +568,11 @@
     "lembrete": "Pé no Freio: hoje, 4/01, três coisas combinadas:\n1. Resultado do teste de seguidor pago: custo por seguidor (R$ 50 dividido pelos seguidores novos de fora da casa).\n2. Verba do teste de cadastro de 11 a 31/01.\n3. Outras redes: ligar a publicação automática dos Reels no Facebook e começar o teste de 4 semanas no TikTok.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 4/01. Leia o resultado do impulsionamento, me recomende a verba do teste de cadastro de janeiro e me guie no Facebook automático e no teste do TikTok.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
   {
-    "quando": "2027-01-11T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
-  },
-  {
-    "quando": "2026-12-18T10:00:00-03:00",
-    "lembrete": "Pé no Freio: liberar as mensagens diretas automáticas da palavra FREIO, antes do anúncio de 26/12 (10 min).\n\nPasso a passo:\n1. No celular, no Instagram @penofreio.com.br: perfil, ☰, Configurações, Mensagens e respostas aos stories, Ferramentas conectadas. Ligue \"Permitir acesso às mensagens\".\n2. No computador, abra developers.facebook.com, Meus apps, \"Pé no Freio Publicador\", Casos de uso, Instagram, Permissões. Adicione instagram_manage_messages.\n3. Abra business.facebook.com/settings, portfólio \"Pé no Freio Conteúdo\", Usuários do sistema, \"publicador-instagram\", Gerar novo token. App \"Pé no Freio Publicador\", expiração Nunca. Marque instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_comments e instagram_manage_messages.\n4. Cole o token novo no arquivo .env da pasta pe-no-freio-marketing, na linha INSTAGRAM_ACCESS_TOKEN (nunca no chat).\n5. Abra uma conversa com o Claude e cole: \"Troquei o token com a permissão de mensagens. Teste a DM automática do FREIO.\"\n6. Comente FREIO num post nosso pelo seu perfil pessoal para o teste.\n\nSe algum menu não aparecer com esse nome, mande um print para o Claude."
-  },
-  {
     "quando": "2027-01-05T09:00:00-03:00",
     "lembrete": "Pé no Freio: antes de abrir a lista, aprovar o texto da contrapartida do piloto (vai no convite de quem entrar no piloto).\n\nRascunho de 15/12: \"O piloto é gratuito. Em troca, pedimos três coisas: responder 3 perguntas curtas depois da primeira fatura com o Pé no Freio; se fizer sentido, contar para alguém que vive o mesmo aperto; e, se quiser, deixar um depoimento, que só usamos com a sua autorização.\"\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 5/01. Vamos fechar o texto da contrapartida do piloto (analises/2026-12-15-skills-primeiras-vendas).\"\n4. Responda ao bloco \"Preciso de você\" no fim da resposta."
+  },
+  {
+    "quando": "2027-01-11T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   }
 ]
