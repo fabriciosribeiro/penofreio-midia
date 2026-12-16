@@ -570,7 +570,7 @@
   },
   {
     "quando": "2026-12-21T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 21/12, é o dia de decisões combinado:\n- qual episódio vira o anúncio de 26 a 30/12;\n- o ritmo dos memes (regra de 21/12);\n- trocar o fixado \"O 13º chegou\", cujo tema venceu em 20/12.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 21/12. Leia as métricas de dezembro e me recomende o criativo do anúncio de 26 a 30/12, o ritmo dos memes e a troca do fixado do 13º.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+    "lembrete": "Pé no Freio: hoje, 21/12, é o dia de decisões combinado:\n- qual episódio vira o anúncio de 26 a 30/12;\n- o ritmo dos memes (regra de 21/12);\n- trocar o fixado \"O 13º chegou\", cujo tema venceu em 20/12;\n- conferir se o advogado e o contador responderam (a lista de janeiro depende disso).\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 21/12. Leia as métricas de dezembro e me recomende o criativo do anúncio de 26 a 30/12, o ritmo dos memes e a troca do fixado do 13º.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
   {
     "quando": "2026-12-22T09:00:00-03:00",
@@ -590,7 +590,7 @@
   },
   {
     "quando": "2027-01-04T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 4/01, três coisas combinadas:\n1. Resultado do teste de seguidor pago: custo por seguidor (R$ 50 dividido pelos seguidores novos de fora da casa).\n2. Verba do teste de cadastro de 11 a 31/01.\n3. Outras redes: ligar a publicação automática dos Reels no Facebook e começar o teste de 4 semanas no TikTok.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 4/01. Leia o resultado do impulsionamento, me recomende a verba do teste de cadastro de janeiro e me guie no Facebook automático e no teste do TikTok.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+    "lembrete": "Pé no Freio: hoje, 4/01, três coisas combinadas:\n1. Resultado do teste de seguidor pago: custo por seguidor (R$ 50 dividido pelos seguidores novos de fora da casa).\n2. Verba do teste de cadastro de 11 a 31/01.\n3. Outras redes: ligar a publicação automática dos Reels no Facebook e começar o teste de 4 semanas no TikTok.\n4. Ensaio do bot com 2 ou 3 pessoas próximas (1 a 2 semanas, só para achar erro): já começou?\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 4/01. Leia o resultado do impulsionamento, me recomende a verba do teste de cadastro de janeiro e me guie no Facebook automático e no teste do TikTok.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
   {
     "quando": "2027-01-05T09:00:00-03:00",
@@ -598,6 +598,6 @@
   },
   {
     "quando": "2027-01-11T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 11/01, conferir como está o teste fechado do bot com familiares e amigos. A lista de espera ficou sem data em 15/12 (D187) e só abre depois do resultado desse teste; até lá nenhum post promete data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Veja em que pé está o teste fechado no repositório do produto e o que muda no plano do Instagram para janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+    "lembrete": "Pé no Freio: hoje, 11/01, conferir se a lista de espera já pode abrir. Três condições: (1) a primeira versão do bot pronta, com os erros do ensaio corrigidos; (2) resposta do advogado sobre abrir como pessoa física ou com empresa; (3) aviso de privacidade e pixel prontos no site. Aberta a lista, o teste é com 10 a 20 pessoas vindas dela. Até lá os posts dizem \"em breve\", sem data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira as três condições para abrir a lista e o que muda no plano do Instagram.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   }
 ]
