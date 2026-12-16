@@ -582,6 +582,6 @@
   },
   {
     "quando": "2027-01-11T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, 11/01, é a data pensada para abrir a lista de espera e começar o teste de anúncio de cadastro (até 31/01). Só abre se a landing estiver atualizada e o piloto tiver data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Confira se a lista pode abrir (landing, data do piloto, pixel) e me guie no anúncio de cadastro de janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+    "lembrete": "Pé no Freio: hoje, 11/01, conferir como está o teste fechado do bot com familiares e amigos. A lista de espera ficou sem data em 15/12 (D187) e só abre depois do resultado desse teste; até lá nenhum post promete data.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 11/01. Veja em que pé está o teste fechado no repositório do produto e o que muda no plano do Instagram para janeiro.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   }
 ]
