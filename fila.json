@@ -560,11 +560,13 @@
   },
   {
     "quando": "2026-12-18T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje, das 9h às 12h, é o plantão jurídico (provável último do ano). Confira se o e-mail foi respondido; se não, chame no WhatsApp do plantão. Não abrir a empresa antes da resposta."
+    "lembrete": "Pé no Freio: hoje, das 9h às 12h, é o plantão jurídico (provável último do ano). Confira se o e-mail foi respondido; se não, chame no WhatsApp do plantão. Não abrir a empresa antes da resposta.",
+    "enviado": "2026-12-18T14:12+00:00"
   },
   {
     "quando": "2026-12-18T10:00:00-03:00",
-    "lembrete": "Pé no Freio: liberar as mensagens diretas automáticas da palavra FREIO, antes do anúncio de 26/12 (10 min).\n\nPasso a passo:\n1. No celular, no Instagram @penofreio.com.br: perfil, ☰, Configurações, Mensagens e respostas aos stories, Ferramentas conectadas. Ligue \"Permitir acesso às mensagens\".\n2. No computador, abra developers.facebook.com, Meus apps, \"Pé no Freio Publicador\", Casos de uso, Instagram, Permissões. Adicione instagram_manage_messages.\n3. Abra business.facebook.com/settings, portfólio \"Pé no Freio Conteúdo\", Usuários do sistema, \"publicador-instagram\", Gerar novo token. App \"Pé no Freio Publicador\", expiração Nunca. Marque instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_comments e instagram_manage_messages.\n4. Cole o token novo no arquivo .env da pasta pe-no-freio-marketing, na linha INSTAGRAM_ACCESS_TOKEN (nunca no chat).\n5. Abra uma conversa com o Claude e cole: \"Troquei o token com a permissão de mensagens. Teste a DM automática do FREIO.\"\n6. Comente FREIO num post nosso pelo seu perfil pessoal para o teste.\n\nSe algum menu não aparecer com esse nome, mande um print para o Claude."
+    "lembrete": "Pé no Freio: liberar as mensagens diretas automáticas da palavra FREIO, antes do anúncio de 26/12 (10 min).\n\nPasso a passo:\n1. No celular, no Instagram @penofreio.com.br: perfil, ☰, Configurações, Mensagens e respostas aos stories, Ferramentas conectadas. Ligue \"Permitir acesso às mensagens\".\n2. No computador, abra developers.facebook.com, Meus apps, \"Pé no Freio Publicador\", Casos de uso, Instagram, Permissões. Adicione instagram_manage_messages.\n3. Abra business.facebook.com/settings, portfólio \"Pé no Freio Conteúdo\", Usuários do sistema, \"publicador-instagram\", Gerar novo token. App \"Pé no Freio Publicador\", expiração Nunca. Marque instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_comments e instagram_manage_messages.\n4. Cole o token novo no arquivo .env da pasta pe-no-freio-marketing, na linha INSTAGRAM_ACCESS_TOKEN (nunca no chat).\n5. Abra uma conversa com o Claude e cole: \"Troquei o token com a permissão de mensagens. Teste a DM automática do FREIO.\"\n6. Comente FREIO num post nosso pelo seu perfil pessoal para o teste.\n\nSe algum menu não aparecer com esse nome, mande um print para o Claude.",
+    "enviado": "2026-12-18T14:12+00:00"
   },
   {
     "quando": "2026-12-18T19:00:00-03:00",
