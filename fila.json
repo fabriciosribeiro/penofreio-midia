@@ -624,6 +624,26 @@
     "enviado": "2026-12-22T14:56+00:00"
   },
   {
+    "quando": "2026-12-22T19:00:00-03:00",
+    "imagem": "2026-12-22-historia-grao.jpg",
+    "video": "2026-12-22-historia-grao.mp4",
+    "capa": "2026-12-22-historia-grao.jpg",
+    "legenda": "A fatura chegou e nenhum gasto foi grande. Então, cadê o dinheiro?\n\nDe grão em grão o saco enche. E esvazia também:\n1. Separa o que já tem dono (contas e parcelas) e põe os gastos pequenos numa lista\n2. Calcula o mês e o ano\n3. Pausa um dia antes do próximo pedido: eu escolhi esse grão?\n4. Decide o que fica\n\nNo exemplo: R$ 160 + R$ 80 + R$ 160 = R$ 400 no mês, ou R$ 4.800 no ano. Escolhendo o que fica (cafezinho R$ 160, delivery 2 × R$ 40 e uma assinatura de R$ 40), são R$ 280, e R$ 120 por mês param de sumir: R$ 1.440 no ano.\n\nSalva pra lembrar na próxima fatura. E manda pra quem divide as contas com você.\n\nValores de exemplo. História e personagens fictícios. Ditado popular adaptado. Música original. Narração e ilustração com ajuda de IA.\n\n#financaspessoais #organizacaofinanceira #delivery #salario",
+    "alt": "Vídeo ilustrado com narração. Texto no topo: nenhum gasto foi grande, cadê o dinheiro? Beto olha a fatura no celular: um pedido R$ 40, uma assinatura R$ 40, um cafezinho R$ 8. O cartão vira a conta do mês: 4 pedidos R$ 160, 2 assinaturas R$ 80, 20 cafezinhos R$ 160, no mês R$ 400. A carteira abre vazia e uma mariposa sai voando. Ditado: de grão em grão a galinha enche o papo, mas vale pros dois lados, um saco cheio e um saco vazio. Na fábula, Beto de camponês anda com um saco furado e deixa uma trilha de grãos até a feira. Moral: grão pequeno não faz barulho, mas enche ou esvazia o saco. Um placar de quatro passos aparece. Um, separa: contas e parcelas, depois os gastos pequenos numa lista. Dois, calcula: R$ 160, R$ 80 e R$ 160 somam R$ 400 no mês e R$ 4.800 no ano. Três, pausa: um dia antes do próximo pedido; o camponês remenda o saco. Quatro, decide o que fica: o cafezinho fica, o delivery fica em dois pedidos e a assinatura esquecida sai; eram R$ 400, ficam R$ 280. Lia e Beto: R$ 120 por mês param de sumir, R$ 1.440 no ano. Final com a lista dos quatro passos, salva pra lembrar na próxima fatura, o logo do Pé no Freio e @penofreio.com.br. Valores de exemplo.",
+    "ia": true,
+    "publicado": null
+  },
+  {
+    "quando": "2026-12-22T19:05:00-03:00",
+    "lembrete": "Pé no Freio: o vídeo do saco furado sai pelo robô agora (pode atrasar um pouco). Não publique à mão. Depois que chegar o aviso de post publicado:\n1. No post, confira se o rótulo de IA aparece; se não, ligue.\n2. Fixe o comentário (texto na próxima mensagem).\n3. Story 1: compartilhe o Reels no story com o texto \"Novo episódio: o saco furado. Salva pra lembrar na próxima fatura.\" e a figurinha de link ou de compartilhar para o Reels.",
+    "texto_app": "Se você divide as contas da casa com alguém, manda este vídeo pra essa pessoa antes da próxima fatura. Grão pequeno não faz barulho, mas soma pros dois."
+  },
+  {
+    "quando": "2026-12-23T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje de manhã é o segundo Story do saco furado. O texto vem na próxima mensagem.",
+    "texto_app": "Ontem: R$ 400 por mês em gastos pequenos viram R$ 4.800 no ano. Valores de exemplo. Salva o vídeo pra próxima fatura."
+  },
+  {
     "quando": "2026-12-23T19:00:00-03:00",
     "imagem": "2026-12-23-historia-leiteira.jpg",
     "video": "2026-12-23-historia-leiteira.mp4",
