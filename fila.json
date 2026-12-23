@@ -646,7 +646,8 @@
   {
     "quando": "2026-12-23T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje de manhã é o segundo Story do saco furado. O texto vem na próxima mensagem.",
-    "texto_app": "Ontem: R$ 400 por mês em gastos pequenos viram R$ 4.800 no ano. Valores de exemplo. Salva o vídeo pra próxima fatura."
+    "texto_app": "Ontem: R$ 400 por mês em gastos pequenos viram R$ 4.800 no ano. Valores de exemplo. Salva o vídeo pra próxima fatura.",
+    "enviado": "2026-12-23T14:56+00:00"
   },
   {
     "quando": "2026-12-23T19:00:00-03:00",
