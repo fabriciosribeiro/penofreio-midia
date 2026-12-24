@@ -672,7 +672,8 @@
   {
     "quando": "2026-12-24T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje de manhã é o segundo Story da leiteira. O texto vem na próxima mensagem.",
-    "texto_app": "Parcela de R$ 120 parece pouco. Em 10 vezes, são R$ 1.200. Manda o vídeo de ontem pra quem divide as contas com você."
+    "texto_app": "Parcela de R$ 120 parece pouco. Em 10 vezes, são R$ 1.200. Manda o vídeo de ontem pra quem divide as contas com você.",
+    "enviado": "2026-12-24T14:56+00:00"
   },
   {
     "quando": "2026-12-26T11:00:00-03:00",
