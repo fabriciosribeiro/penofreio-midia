@@ -677,7 +677,8 @@
   },
   {
     "quando": "2026-12-26T11:00:00-03:00",
-    "lembrete": "Pé no Freio: o anúncio de vídeo começa hoje. Confira se está rodando (1 min):\n1. Abra o Gerenciador de Anúncios (app Meta Business Suite ou business.facebook.com/adsmanager).\n2. Na campanha de dezembro, a coluna \"Veiculação\" deve dizer \"Ativo\" e o \"Valor usado\" deve começar a subir até a noite.\n3. Se disser \"Em análise\" depois das 14h ou \"Rejeitado\", abra o Claude e cole: \"O anúncio de 26/12 não está rodando, a veiculação diz: (copie o que aparece)\"."
+    "lembrete": "Pé no Freio: o anúncio de vídeo começa hoje. Confira se está rodando (1 min):\n1. Abra o Gerenciador de Anúncios (app Meta Business Suite ou business.facebook.com/adsmanager).\n2. Na campanha de dezembro, a coluna \"Veiculação\" deve dizer \"Ativo\" e o \"Valor usado\" deve começar a subir até a noite.\n3. Se disser \"Em análise\" depois das 14h ou \"Rejeitado\", abra o Claude e cole: \"O anúncio de 26/12 não está rodando, a veiculação diz: (copie o que aparece)\".",
+    "enviado": "2026-12-26T14:56+00:00"
   },
   {
     "quando": "2026-12-28T09:00:00-03:00",
