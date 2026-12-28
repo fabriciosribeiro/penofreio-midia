@@ -682,11 +682,13 @@
   },
   {
     "quando": "2026-12-28T09:00:00-03:00",
-    "lembrete": "Pé no Freio: hoje é avaliar o teste dos memes do Boleto (14 a 23/12) contra os memes de antes: alcance, envios, visitas ao perfil e quantas rodadas de aprovação cada um pediu.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 28/12. Compare os memes do Boleto com os 8 memes da régua de 1/12 (analises/2026-12-01-revisao-completa) e me diga se o Boleto fica, se os memes caem para 1 ou 2 por semana ou se param.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
+    "lembrete": "Pé no Freio: hoje é avaliar o teste dos memes do Boleto (14 a 23/12) contra os memes de antes: alcance, envios, visitas ao perfil e quantas rodadas de aprovação cada um pediu.\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 28/12. Compare os memes do Boleto com os 8 memes da régua de 1/12 (analises/2026-12-01-revisao-completa) e me diga se o Boleto fica, se os memes caem para 1 ou 2 por semana ou se param.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta.",
+    "enviado": "2026-12-28T14:56+00:00"
   },
   {
     "quando": "2026-12-28T09:05:00-03:00",
-    "lembrete": "Pé no Freio: hoje é a primeira conferência do anúncio grão + explicativo (no ar desde 26/12).\n\n1. Abra o Gerenciador de Anúncios e entre na campanha \"Pé no Freio | grão + explicativo\".\n2. Para cada um dos 2 conjuntos, anote: valor usado, visitas ao perfil, custo por visita, Views e tempo médio.\n3. No Instagram, anote quantos seguidores o perfil tem.\n4. Abra o VS Code na pasta pe-no-freio-marketing e cole para o Claude: \"Primeira conferência do anúncio de 26/12: (cole os números ou os prints)\".\n\nNão pause, não troque vídeo, público nem verba antes de decidir com o Claude. Pausar só se o custo por seguidor passar de R$ 1,29 e quase ninguém que visitar o perfil seguir."
+    "lembrete": "Pé no Freio: hoje é a primeira conferência do anúncio grão + explicativo (no ar desde 26/12).\n\n1. Abra o Gerenciador de Anúncios e entre na campanha \"Pé no Freio | grão + explicativo\".\n2. Para cada um dos 2 conjuntos, anote: valor usado, visitas ao perfil, custo por visita, Views e tempo médio.\n3. No Instagram, anote quantos seguidores o perfil tem.\n4. Abra o VS Code na pasta pe-no-freio-marketing e cole para o Claude: \"Primeira conferência do anúncio de 26/12: (cole os números ou os prints)\".\n\nNão pause, não troque vídeo, público nem verba antes de decidir com o Claude. Pausar só se o custo por seguidor passar de R$ 1,29 e quase ninguém que visitar o perfil seguir.",
+    "enviado": "2026-12-28T14:56+00:00"
   },
   {
     "quando": "2026-12-28T19:00:00-03:00",
