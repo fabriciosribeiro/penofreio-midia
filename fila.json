@@ -710,6 +710,10 @@
     "enviado": "2026-12-29T03:38+00:00"
   },
   {
+    "quando": "2026-12-30T15:00:00-03:00",
+    "lembrete": "Pé no Freio: a prévia nova dos porquinhos precisa estar com você até as 15h de Manaus (16h de Brasília), e o pedido de troca chega à sessão do computador até as 16h30 de Manaus. Se não der, não precisa fazer nada: a versão já aprovada sai às 18h de Manaus."
+  },
+  {
     "quando": "2026-12-30T19:00:00-03:00",
     "imagem": "2026-12-30-porquinhos.jpg",
     "video": "2026-12-30-porquinhos.mp4",
