@@ -710,10 +710,6 @@
     "enviado": "2026-12-29T03:38+00:00"
   },
   {
-    "quando": "2026-12-30T18:00:00-03:00",
-    "lembrete": "Pé no Freio: o Reels dos três porquinhos sai agora (19h de Brasília). 1) Quando publicar, fixe o comentário: abra o Reels, toque em um comentário seu e em Fixar. Texto: \"Salva pra começar sua reserva de emergência no dia do salário: R$ 75 por mês viram R$ 300 em quatro meses. Se não der, R$ 40 viram R$ 160.\" 2) Confira se o rótulo de IA está ligado no Reels. 3) Poste o Story 1: \"Novo episódio: os três porquinhos. Manda pra quem paga tudo em dia.\" com a figurinha de link ou de compartilhar do Reels."
-  },
-  {
     "quando": "2026-12-30T19:00:00-03:00",
     "imagem": "2026-12-30-porquinhos.jpg",
     "video": "2026-12-30-porquinhos.mp4",
@@ -722,6 +718,10 @@
     "alt": "Vídeo ilustrado com narração. Texto no topo: paga tudo em dia, mas só cabe parcelado? Na cozinha, Beto olha o celular, preocupado, e Lia leva as mãos ao rosto: a geladeira pifou, com um alerta vermelho e a etiqueta PIFOU, e o conserto custa R$ 280. Hoje, ele foi parcelado. Num conto adaptado, os porquinhos, Lia e Beto fantasiados, fazem casas de palha, de madeira e de tijolo. Lia e Beto pagam tudo em dia, mas imprevisto não tem data. O lobo sopra, e as casas de palha e de madeira voam; ninguém se machuca. Palha é esperar sobrar; madeira é depender do limite do cartão. Moral: vento não avisa, tijolo se faz antes. Um placar de quatro passos aparece. Um, separa: no dia do salário, antes de sobrar, R$ 75 vão para o pote do imprevisto, o primeiro tijolo; são R$ 2,50 por dia, e moedinhas saem da mão da Lia para o pote. Dois, calcula: um tijolo de R$ 75 por mês, em quatro meses, dá R$ 300, a primeira reserva; o próximo conserto de R$ 280 cabe sem parcelar. Manda pra quem paga tudo em dia e parcela todo imprevisto. Três, pausa: é lobo de verdade? Geladeira quebrada e urgência no dentista, sim; promoção, não. Quatro, decide: na nossa versão, a casa de tijolo fica e o lobo vai embora. Usou, repõe: pagou R$ 280, sobram R$ 20, e no próximo salário um tijolo volta ao pote. E se não der R$ 75? R$ 40 por mês viram R$ 160 em quatro meses: não cobre tudo, mas você não começa do zero. Final com a lista dos quatro passos, manda pra quem paga tudo em dia, o logo do Pé no Freio e @penofreio.com.br. Valores de exemplo.",
     "ia": true,
     "publicado": null
+  },
+  {
+    "quando": "2026-12-30T19:05:00-03:00",
+    "lembrete": "Pé no Freio: o Reels dos três porquinhos saiu às 18h de Manaus (19h de Brasília). 1) Fixe o comentário: abra o Reels, toque em um comentário seu e em Fixar. Texto: \"Salva pra começar sua reserva de emergência no dia do salário: R$ 75 por mês viram R$ 300 em quatro meses. Se não der, R$ 40 viram R$ 160.\" 2) Confira se o rótulo de IA está ligado no Reels. 3) Poste o Story 1: \"Novo episódio: os três porquinhos. Manda pra quem paga tudo em dia.\" com a figurinha de link ou de compartilhar do Reels."
   },
   {
     "quando": "2026-12-31T09:00:00-03:00",
