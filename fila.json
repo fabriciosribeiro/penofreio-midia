@@ -752,6 +752,14 @@
     "publicado": null
   },
   {
+    "quando": "2027-01-01T19:05:00-03:00",
+    "lembrete": "Pé no Freio: o Reels \"O cão e a sombra\" saiu às 18h de Manaus (19h de Brasília). 1) Fixe o comentário: abra o Reels, toque em um comentário seu e em Fixar. Texto: \"Aumento sem dono some. No exemplo: dos R$ 400 a mais, R$ 100 vão para a reserva no dia do salário e R$ 300 para viver melhor. Manda pra quem ganhou aumento e não sentiu.\" 2) Confira se o rótulo de IA está ligado no Reels e se a capa na grade é a nova (se não for: três pontos, Editar, Capa). 3) Poste o Story 1 do cão; o texto aprovado vem na próxima mensagem."
+  },
+  {
+    "quando": "2027-01-02T09:00:00-03:00",
+    "lembrete": "Pé no Freio: hoje de manhã é o Story com enquete do cão (Story 2). O texto aprovado vem na próxima mensagem."
+  },
+  {
     "quando": "2027-01-04T09:00:00-03:00",
     "lembrete": "Pé no Freio: hoje, 4/01, três coisas combinadas:\n1. Resultado do teste de seguidor pago: custo por seguidor (R$ 50 dividido pelos seguidores novos de fora da casa).\n2. Verba do teste de cadastro de 11 a 31/01.\n3. Outras redes: ligar a publicação automática dos Reels no Facebook e começar o teste de 4 semanas no TikTok.\n4. Ensaio do bot com 2 ou 3 pessoas próximas (1 a 2 semanas, só para achar erro): já começou?\n\nPasso a passo (2 min):\n1. No computador, abra o VS Code na pasta pe-no-freio-marketing.\n2. Abra uma conversa com o Claude.\n3. Cole: \"Hoje é 4/01. Leia o resultado do impulsionamento, me recomende a verba do teste de cadastro de janeiro e me guie no Facebook automático e no teste do TikTok.\"\n4. Responda às perguntas do bloco \"Preciso de você\" no fim da resposta."
   },
